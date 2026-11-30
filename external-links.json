@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-23T14:41:59.857477+00:00",
+  "checked_at": "2026-11-30T15:29:32.814730+00:00",
   "live_pages": [
     {
       "page": "index.html",
@@ -191,8 +191,8 @@
         "healthpulse-worldbank.html"
       ],
       "via": "http",
-      "status": 200,
-      "result": "ok"
+      "result": "unknown",
+      "error": "HTTPSConnectionPool(host='datahelpdesk.worldbank.org', port=443): Max retries exceeded with url: /knowledgebase/articles/889392 (Caused by SSLError(SS"
     },
     {
       "url": "https://github.com/harshakavali81-collab",
@@ -3050,9 +3050,9 @@
     }
   ],
   "external_counts": {
-    "ok": 275,
+    "ok": 274,
     "broken": 0,
-    "unknown": 2,
+    "unknown": 3,
     "http-error": 0
   }
 }
