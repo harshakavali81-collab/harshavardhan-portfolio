@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T15:33:25.286338+00:00",
+  "checked_at": "2026-12-07T15:37:40.059450+00:00",
   "definition": "Chromium live HTTPS page navigation load event; 3 cold independent contexts per page; p75 < 3000ms",
   "target_ms": 3000,
   "desktop": "GitHub hosted runner network; no artificial throttling",
@@ -10,318 +10,19 @@
       "page": "index.html",
       "samples": [
         {
-          "load_ms": 523,
-          "domcontentloaded_ms": 401,
-          "lcp_ms": 512
-        },
-        {
-          "load_ms": 209,
-          "domcontentloaded_ms": 98,
-          "lcp_ms": 188
-        },
-        {
-          "load_ms": 188,
-          "domcontentloaded_ms": 93,
-          "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 366.0,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "all-projects.html",
-      "samples": [
-        {
-          "load_ms": 324,
-          "domcontentloaded_ms": 181,
-          "lcp_ms": 288
-        },
-        {
-          "load_ms": 253,
-          "domcontentloaded_ms": 106,
-          "lcp_ms": 208
-        },
-        {
-          "load_ms": 237,
-          "domcontentloaded_ms": 103,
-          "lcp_ms": 192
-        }
-      ],
-      "p75_load_ms": 288.5,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "flagship-projects.html",
-      "samples": [
-        {
-          "load_ms": 222,
-          "domcontentloaded_ms": 109,
+          "load_ms": 459,
+          "domcontentloaded_ms": 355,
           "lcp_ms": 0
         },
         {
-          "load_ms": 97,
-          "domcontentloaded_ms": 35,
+          "load_ms": 136,
+          "domcontentloaded_ms": 62,
           "lcp_ms": 0
         },
         {
-          "load_ms": 90,
-          "domcontentloaded_ms": 36,
+          "load_ms": 144,
+          "domcontentloaded_ms": 67,
           "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 159.5,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "certificates.html",
-      "samples": [
-        {
-          "load_ms": 170,
-          "domcontentloaded_ms": 113,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 88,
-          "domcontentloaded_ms": 35,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 97,
-          "domcontentloaded_ms": 41,
-          "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 133.5,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "portfolio-readiness.html",
-      "samples": [
-        {
-          "load_ms": 180,
-          "domcontentloaded_ms": 126,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 93,
-          "domcontentloaded_ms": 38,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 92,
-          "domcontentloaded_ms": 38,
-          "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 136.5,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "career-portfolio.html",
-      "samples": [
-        {
-          "load_ms": 172,
-          "domcontentloaded_ms": 118,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 93,
-          "domcontentloaded_ms": 38,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 92,
-          "domcontentloaded_ms": 40,
-          "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 132.5,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "work.html",
-      "samples": [
-        {
-          "load_ms": 327,
-          "domcontentloaded_ms": 252,
-          "lcp_ms": 296
-        },
-        {
-          "load_ms": 201,
-          "domcontentloaded_ms": 96,
-          "lcp_ms": 200
-        },
-        {
-          "load_ms": 197,
-          "domcontentloaded_ms": 93,
-          "lcp_ms": 192
-        }
-      ],
-      "p75_load_ms": 264.0,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "job-platforms.html",
-      "samples": [
-        {
-          "load_ms": 313,
-          "domcontentloaded_ms": 232,
-          "lcp_ms": 272
-        },
-        {
-          "load_ms": 217,
-          "domcontentloaded_ms": 98,
-          "lcp_ms": 188
-        },
-        {
-          "load_ms": 215,
-          "domcontentloaded_ms": 90,
-          "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 265.0,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "evidence.html",
-      "samples": [
-        {
-          "load_ms": 331,
-          "domcontentloaded_ms": 263,
-          "lcp_ms": 308
-        },
-        {
-          "load_ms": 215,
-          "domcontentloaded_ms": 107,
-          "lcp_ms": 200
-        },
-        {
-          "load_ms": 202,
-          "domcontentloaded_ms": 93,
-          "lcp_ms": 188
-        }
-      ],
-      "p75_load_ms": 273.0,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "engineering.html",
-      "samples": [
-        {
-          "load_ms": 286,
-          "domcontentloaded_ms": 116,
-          "lcp_ms": 248
-        },
-        {
-          "load_ms": 93,
-          "domcontentloaded_ms": 38,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 212,
-          "domcontentloaded_ms": 44,
-          "lcp_ms": 180
-        }
-      ],
-      "p75_load_ms": 249.0,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "proof-map.html",
-      "samples": [
-        {
-          "load_ms": 276,
-          "domcontentloaded_ms": 203,
-          "lcp_ms": 252
-        },
-        {
-          "load_ms": 199,
-          "domcontentloaded_ms": 129,
-          "lcp_ms": 172
-        },
-        {
-          "load_ms": 199,
-          "domcontentloaded_ms": 130,
-          "lcp_ms": 168
-        }
-      ],
-      "p75_load_ms": 237.5,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "hiring.html",
-      "samples": [
-        {
-          "load_ms": 278,
-          "domcontentloaded_ms": 114,
-          "lcp_ms": 252
-        },
-        {
-          "load_ms": 96,
-          "domcontentloaded_ms": 38,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 95,
-          "domcontentloaded_ms": 40,
-          "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 187.0,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "interview.html",
-      "samples": [
-        {
-          "load_ms": 174,
-          "domcontentloaded_ms": 122,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 94,
-          "domcontentloaded_ms": 35,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 91,
-          "domcontentloaded_ms": 36,
-          "lcp_ms": 0
-        }
-      ],
-      "p75_load_ms": 134.0,
-      "under_3_seconds": true
-    },
-    {
-      "profile": "desktop",
-      "page": "profile.html",
-      "samples": [
-        {
-          "load_ms": 347,
-          "domcontentloaded_ms": 246,
-          "lcp_ms": 284
-        },
-        {
-          "load_ms": 242,
-          "domcontentloaded_ms": 161,
-          "lcp_ms": 204
-        },
-        {
-          "load_ms": 256,
-          "domcontentloaded_ms": 170,
-          "lcp_ms": 220
         }
       ],
       "p75_load_ms": 301.5,
@@ -329,25 +30,324 @@
     },
     {
       "profile": "desktop",
-      "page": "contact.html",
+      "page": "all-projects.html",
       "samples": [
         {
-          "load_ms": 291,
-          "domcontentloaded_ms": 219,
+          "load_ms": 177,
+          "domcontentloaded_ms": 85,
           "lcp_ms": 0
         },
         {
-          "load_ms": 210,
-          "domcontentloaded_ms": 135,
-          "lcp_ms": 184
+          "load_ms": 153,
+          "domcontentloaded_ms": 59,
+          "lcp_ms": 152
         },
         {
-          "load_ms": 213,
-          "domcontentloaded_ms": 141,
-          "lcp_ms": 192
+          "load_ms": 151,
+          "domcontentloaded_ms": 65,
+          "lcp_ms": 0
         }
       ],
-      "p75_load_ms": 252.0,
+      "p75_load_ms": 165.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "flagship-projects.html",
+      "samples": [
+        {
+          "load_ms": 170,
+          "domcontentloaded_ms": 79,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 64,
+          "domcontentloaded_ms": 30,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 47,
+          "domcontentloaded_ms": 29,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 117.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "certificates.html",
+      "samples": [
+        {
+          "load_ms": 78,
+          "domcontentloaded_ms": 58,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 400,
+          "domcontentloaded_ms": 30,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 50,
+          "domcontentloaded_ms": 25,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 239.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "portfolio-readiness.html",
+      "samples": [
+        {
+          "load_ms": 81,
+          "domcontentloaded_ms": 54,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 50,
+          "domcontentloaded_ms": 25,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 51,
+          "domcontentloaded_ms": 26,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 66.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "career-portfolio.html",
+      "samples": [
+        {
+          "load_ms": 522,
+          "domcontentloaded_ms": 43,
+          "lcp_ms": 528
+        },
+        {
+          "load_ms": 54,
+          "domcontentloaded_ms": 29,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 245,
+          "domcontentloaded_ms": 28,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 383.5,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "work.html",
+      "samples": [
+        {
+          "load_ms": 440,
+          "domcontentloaded_ms": 313,
+          "lcp_ms": 416
+        },
+        {
+          "load_ms": 171,
+          "domcontentloaded_ms": 57,
+          "lcp_ms": 156
+        },
+        {
+          "load_ms": 172,
+          "domcontentloaded_ms": 61,
+          "lcp_ms": 164
+        }
+      ],
+      "p75_load_ms": 306.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "job-platforms.html",
+      "samples": [
+        {
+          "load_ms": 567,
+          "domcontentloaded_ms": 488,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 183,
+          "domcontentloaded_ms": 104,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 223,
+          "domcontentloaded_ms": 146,
+          "lcp_ms": 240
+        }
+      ],
+      "p75_load_ms": 395.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "evidence.html",
+      "samples": [
+        {
+          "load_ms": 166,
+          "domcontentloaded_ms": 140,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 275,
+          "domcontentloaded_ms": 195,
+          "lcp_ms": 280
+        },
+        {
+          "load_ms": 129,
+          "domcontentloaded_ms": 58,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 220.5,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "engineering.html",
+      "samples": [
+        {
+          "load_ms": 88,
+          "domcontentloaded_ms": 58,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 52,
+          "domcontentloaded_ms": 26,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 52,
+          "domcontentloaded_ms": 29,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 70.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "proof-map.html",
+      "samples": [
+        {
+          "load_ms": 348,
+          "domcontentloaded_ms": 319,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 115,
+          "domcontentloaded_ms": 52,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 120,
+          "domcontentloaded_ms": 57,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 234.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "hiring.html",
+      "samples": [
+        {
+          "load_ms": 72,
+          "domcontentloaded_ms": 50,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 338,
+          "domcontentloaded_ms": 26,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 69,
+          "domcontentloaded_ms": 32,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 205.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "interview.html",
+      "samples": [
+        {
+          "load_ms": 73,
+          "domcontentloaded_ms": 49,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 56,
+          "domcontentloaded_ms": 27,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 59,
+          "domcontentloaded_ms": 24,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 66.0,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "profile.html",
+      "samples": [
+        {
+          "load_ms": 194,
+          "domcontentloaded_ms": 151,
+          "lcp_ms": 196
+        },
+        {
+          "load_ms": 149,
+          "domcontentloaded_ms": 123,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 128,
+          "domcontentloaded_ms": 47,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 171.5,
+      "under_3_seconds": true
+    },
+    {
+      "profile": "desktop",
+      "page": "contact.html",
+      "samples": [
+        {
+          "load_ms": 169,
+          "domcontentloaded_ms": 146,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 303,
+          "domcontentloaded_ms": 273,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 208,
+          "domcontentloaded_ms": 178,
+          "lcp_ms": 0
+        }
+      ],
+      "p75_load_ms": 255.5,
       "under_3_seconds": true
     },
     {
@@ -355,22 +355,22 @@
       "page": "resumes.html",
       "samples": [
         {
-          "load_ms": 178,
-          "domcontentloaded_ms": 124,
+          "load_ms": 74,
+          "domcontentloaded_ms": 51,
           "lcp_ms": 0
         },
         {
-          "load_ms": 88,
-          "domcontentloaded_ms": 35,
+          "load_ms": 58,
+          "domcontentloaded_ms": 28,
           "lcp_ms": 0
         },
         {
-          "load_ms": 87,
-          "domcontentloaded_ms": 38,
+          "load_ms": 51,
+          "domcontentloaded_ms": 27,
           "lcp_ms": 0
         }
       ],
-      "p75_load_ms": 133.0,
+      "p75_load_ms": 66.0,
       "under_3_seconds": true
     },
     {
@@ -378,22 +378,22 @@
       "page": "quality.html",
       "samples": [
         {
-          "load_ms": 165,
-          "domcontentloaded_ms": 112,
+          "load_ms": 117,
+          "domcontentloaded_ms": 56,
           "lcp_ms": 0
         },
         {
-          "load_ms": 89,
-          "domcontentloaded_ms": 36,
+          "load_ms": 52,
+          "domcontentloaded_ms": 28,
           "lcp_ms": 0
         },
         {
-          "load_ms": 98,
-          "domcontentloaded_ms": 40,
+          "load_ms": 185,
+          "domcontentloaded_ms": 25,
           "lcp_ms": 0
         }
       ],
-      "p75_load_ms": 131.5,
+      "p75_load_ms": 151.0,
       "under_3_seconds": true
     },
     {
@@ -401,22 +401,22 @@
       "page": "cases/demandpilot.html",
       "samples": [
         {
-          "load_ms": 165,
-          "domcontentloaded_ms": 114,
+          "load_ms": 70,
+          "domcontentloaded_ms": 43,
           "lcp_ms": 0
         },
         {
-          "load_ms": 91,
-          "domcontentloaded_ms": 37,
+          "load_ms": 141,
+          "domcontentloaded_ms": 29,
           "lcp_ms": 0
         },
         {
-          "load_ms": 96,
-          "domcontentloaded_ms": 37,
+          "load_ms": 54,
+          "domcontentloaded_ms": 30,
           "lcp_ms": 0
         }
       ],
-      "p75_load_ms": 130.5,
+      "p75_load_ms": 105.5,
       "under_3_seconds": true
     },
     {
@@ -424,22 +424,22 @@
       "page": "cases/transactionshield.html",
       "samples": [
         {
-          "load_ms": 191,
-          "domcontentloaded_ms": 122,
+          "load_ms": 568,
+          "domcontentloaded_ms": 539,
           "lcp_ms": 0
         },
         {
-          "load_ms": 90,
-          "domcontentloaded_ms": 35,
+          "load_ms": 199,
+          "domcontentloaded_ms": 32,
           "lcp_ms": 0
         },
         {
-          "load_ms": 90,
-          "domcontentloaded_ms": 37,
+          "load_ms": 55,
+          "domcontentloaded_ms": 30,
           "lcp_ms": 0
         }
       ],
-      "p75_load_ms": 140.5,
+      "p75_load_ms": 383.5,
       "under_3_seconds": true
     },
     {
@@ -447,22 +447,22 @@
       "page": "index.html",
       "samples": [
         {
-          "load_ms": 2597,
-          "domcontentloaded_ms": 1014,
-          "lcp_ms": 2020
+          "load_ms": 2560,
+          "domcontentloaded_ms": 1033,
+          "lcp_ms": 2040
         },
         {
-          "load_ms": 2574,
-          "domcontentloaded_ms": 991,
-          "lcp_ms": 1992
+          "load_ms": 2595,
+          "domcontentloaded_ms": 972,
+          "lcp_ms": 1984
         },
         {
-          "load_ms": 2582,
-          "domcontentloaded_ms": 1010,
-          "lcp_ms": 2052
+          "load_ms": 2566,
+          "domcontentloaded_ms": 1091,
+          "lcp_ms": 2076
         }
       ],
-      "p75_load_ms": 2589.5,
+      "p75_load_ms": 2580.5,
       "under_3_seconds": true
     },
     {
@@ -471,21 +471,21 @@
       "samples": [
         {
           "load_ms": 1756,
-          "domcontentloaded_ms": 1036,
-          "lcp_ms": 1044
-        },
-        {
-          "load_ms": 1751,
-          "domcontentloaded_ms": 1029,
-          "lcp_ms": 1036
+          "domcontentloaded_ms": 949,
+          "lcp_ms": 956
         },
         {
           "load_ms": 1750,
-          "domcontentloaded_ms": 1032,
-          "lcp_ms": 1040
+          "domcontentloaded_ms": 956,
+          "lcp_ms": 960
+        },
+        {
+          "load_ms": 1842,
+          "domcontentloaded_ms": 1029,
+          "lcp_ms": 1044
         }
       ],
-      "p75_load_ms": 1753.5,
+      "p75_load_ms": 1799.0,
       "under_3_seconds": true
     },
     {
@@ -493,22 +493,22 @@
       "page": "flagship-projects.html",
       "samples": [
         {
-          "load_ms": 1368,
+          "load_ms": 575,
+          "domcontentloaded_ms": 174,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 578,
           "domcontentloaded_ms": 180,
-          "lcp_ms": 744
+          "lcp_ms": 0
         },
         {
-          "load_ms": 1360,
-          "domcontentloaded_ms": 178,
-          "lcp_ms": 740
-        },
-        {
-          "load_ms": 1382,
-          "domcontentloaded_ms": 189,
-          "lcp_ms": 764
+          "load_ms": 1337,
+          "domcontentloaded_ms": 180,
+          "lcp_ms": 716
         }
       ],
-      "p75_load_ms": 1375.0,
+      "p75_load_ms": 957.5,
       "under_3_seconds": true
     },
     {
@@ -516,22 +516,22 @@
       "page": "certificates.html",
       "samples": [
         {
-          "load_ms": 1570,
-          "domcontentloaded_ms": 189,
-          "lcp_ms": 812
+          "load_ms": 1525,
+          "domcontentloaded_ms": 188,
+          "lcp_ms": 776
         },
         {
-          "load_ms": 617,
-          "domcontentloaded_ms": 181,
-          "lcp_ms": 0
+          "load_ms": 1524,
+          "domcontentloaded_ms": 180,
+          "lcp_ms": 772
         },
         {
-          "load_ms": 617,
-          "domcontentloaded_ms": 186,
-          "lcp_ms": 0
+          "load_ms": 1531,
+          "domcontentloaded_ms": 178,
+          "lcp_ms": 776
         }
       ],
-      "p75_load_ms": 1093.5,
+      "p75_load_ms": 1528.0,
       "under_3_seconds": true
     },
     {
@@ -539,22 +539,22 @@
       "page": "portfolio-readiness.html",
       "samples": [
         {
-          "load_ms": 1532,
+          "load_ms": 1507,
           "domcontentloaded_ms": 183,
-          "lcp_ms": 844
+          "lcp_ms": 796
         },
         {
-          "load_ms": 1534,
+          "load_ms": 601,
+          "domcontentloaded_ms": 181,
+          "lcp_ms": 0
+        },
+        {
+          "load_ms": 1502,
           "domcontentloaded_ms": 182,
-          "lcp_ms": 848
-        },
-        {
-          "load_ms": 1553,
-          "domcontentloaded_ms": 193,
-          "lcp_ms": 860
+          "lcp_ms": 800
         }
       ],
-      "p75_load_ms": 1543.5,
+      "p75_load_ms": 1504.5,
       "under_3_seconds": true
     },
     {
@@ -562,22 +562,22 @@
       "page": "career-portfolio.html",
       "samples": [
         {
-          "load_ms": 594,
-          "domcontentloaded_ms": 190,
-          "lcp_ms": 0
+          "load_ms": 1808,
+          "domcontentloaded_ms": 180,
+          "lcp_ms": 760
         },
         {
-          "load_ms": 568,
-          "domcontentloaded_ms": 189,
-          "lcp_ms": 0
+          "load_ms": 1794,
+          "domcontentloaded_ms": 180,
+          "lcp_ms": 748
         },
         {
-          "load_ms": 1862,
-          "domcontentloaded_ms": 193,
-          "lcp_ms": 816
+          "load_ms": 1809,
+          "domcontentloaded_ms": 182,
+          "lcp_ms": 752
         }
       ],
-      "p75_load_ms": 1228.0,
+      "p75_load_ms": 1808.5,
       "under_3_seconds": true
     },
     {
@@ -585,22 +585,22 @@
       "page": "work.html",
       "samples": [
         {
-          "load_ms": 2135,
-          "domcontentloaded_ms": 686,
-          "lcp_ms": 916
+          "load_ms": 2037,
+          "domcontentloaded_ms": 811,
+          "lcp_ms": 824
         },
         {
-          "load_ms": 2112,
-          "domcontentloaded_ms": 658,
-          "lcp_ms": 900
+          "load_ms": 2044,
+          "domcontentloaded_ms": 822,
+          "lcp_ms": 832
         },
         {
-          "load_ms": 2074,
-          "domcontentloaded_ms": 832,
-          "lcp_ms": 852
+          "load_ms": 2037,
+          "domcontentloaded_ms": 807,
+          "lcp_ms": 820
         }
       ],
-      "p75_load_ms": 2123.5,
+      "p75_load_ms": 2040.5,
       "under_3_seconds": true
     },
     {
@@ -608,22 +608,22 @@
       "page": "job-platforms.html",
       "samples": [
         {
-          "load_ms": 1718,
-          "domcontentloaded_ms": 880,
-          "lcp_ms": 888
-        },
-        {
           "load_ms": 1725,
-          "domcontentloaded_ms": 876,
-          "lcp_ms": 896
+          "domcontentloaded_ms": 841,
+          "lcp_ms": 852
         },
         {
-          "load_ms": 1723,
-          "domcontentloaded_ms": 641,
-          "lcp_ms": 936
+          "load_ms": 1717,
+          "domcontentloaded_ms": 829,
+          "lcp_ms": 840
+        },
+        {
+          "load_ms": 1710,
+          "domcontentloaded_ms": 826,
+          "lcp_ms": 828
         }
       ],
-      "p75_load_ms": 1724.0,
+      "p75_load_ms": 1721.0,
       "under_3_seconds": true
     },
     {
@@ -631,22 +631,22 @@
       "page": "evidence.html",
       "samples": [
         {
-          "load_ms": 1647,
-          "domcontentloaded_ms": 675,
-          "lcp_ms": 872
+          "load_ms": 1615,
+          "domcontentloaded_ms": 799,
+          "lcp_ms": 808
         },
         {
-          "load_ms": 1652,
-          "domcontentloaded_ms": 682,
-          "lcp_ms": 884
+          "load_ms": 1627,
+          "domcontentloaded_ms": 798,
+          "lcp_ms": 816
         },
         {
-          "load_ms": 1633,
-          "domcontentloaded_ms": 819,
-          "lcp_ms": 824
+          "load_ms": 1617,
+          "domcontentloaded_ms": 674,
+          "lcp_ms": 844
         }
       ],
-      "p75_load_ms": 1649.5,
+      "p75_load_ms": 1622.0,
       "under_3_seconds": true
     },
     {
@@ -654,22 +654,22 @@
       "page": "engineering.html",
       "samples": [
         {
-          "load_ms": 1772,
-          "domcontentloaded_ms": 188,
-          "lcp_ms": 868
+          "load_ms": 1696,
+          "domcontentloaded_ms": 180,
+          "lcp_ms": 788
         },
         {
-          "load_ms": 631,
-          "domcontentloaded_ms": 182,
-          "lcp_ms": 0
+          "load_ms": 1721,
+          "domcontentloaded_ms": 175,
+          "lcp_ms": 824
         },
         {
-          "load_ms": 643,
-          "domcontentloaded_ms": 186,
-          "lcp_ms": 0
+          "load_ms": 1689,
+          "domcontentloaded_ms": 174,
+          "lcp_ms": 780
         }
       ],
-      "p75_load_ms": 1207.5,
+      "p75_load_ms": 1708.5,
       "under_3_seconds": true
     },
     {
@@ -677,22 +677,22 @@
       "page": "proof-map.html",
       "samples": [
         {
-          "load_ms": 1728,
-          "domcontentloaded_ms": 822,
-          "lcp_ms": 796
+          "load_ms": 1698,
+          "domcontentloaded_ms": 806,
+          "lcp_ms": 780
         },
         {
-          "load_ms": 1713,
-          "domcontentloaded_ms": 813,
-          "lcp_ms": 788
+          "load_ms": 1712,
+          "domcontentloaded_ms": 818,
+          "lcp_ms": 792
         },
         {
-          "load_ms": 1734,
-          "domcontentloaded_ms": 824,
-          "lcp_ms": 800
+          "load_ms": 1675,
+          "domcontentloaded_ms": 778,
+          "lcp_ms": 752
         }
       ],
-      "p75_load_ms": 1731.0,
+      "p75_load_ms": 1705.0,
       "under_3_seconds": true
     },
     {
@@ -700,22 +700,22 @@
       "page": "hiring.html",
       "samples": [
         {
-          "load_ms": 660,
-          "domcontentloaded_ms": 190,
-          "lcp_ms": 0
+          "load_ms": 1574,
+          "domcontentloaded_ms": 178,
+          "lcp_ms": 796
         },
         {
-          "load_ms": 661,
-          "domcontentloaded_ms": 189,
-          "lcp_ms": 0
+          "load_ms": 1585,
+          "domcontentloaded_ms": 182,
+          "lcp_ms": 816
         },
         {
-          "load_ms": 1598,
-          "domcontentloaded_ms": 186,
-          "lcp_ms": 820
+          "load_ms": 1571,
+          "domcontentloaded_ms": 184,
+          "lcp_ms": 796
         }
       ],
-      "p75_load_ms": 1129.5,
+      "p75_load_ms": 1579.5,
       "under_3_seconds": true
     },
     {
@@ -723,22 +723,22 @@
       "page": "interview.html",
       "samples": [
         {
-          "load_ms": 626,
-          "domcontentloaded_ms": 180,
-          "lcp_ms": 0
-        },
-        {
-          "load_ms": 1599,
-          "domcontentloaded_ms": 186,
+          "load_ms": 1591,
+          "domcontentloaded_ms": 185,
           "lcp_ms": 808
         },
         {
-          "load_ms": 1630,
-          "domcontentloaded_ms": 180,
-          "lcp_ms": 832
+          "load_ms": 1593,
+          "domcontentloaded_ms": 179,
+          "lcp_ms": 804
+        },
+        {
+          "load_ms": 1556,
+          "domcontentloaded_ms": 174,
+          "lcp_ms": 776
         }
       ],
-      "p75_load_ms": 1614.5,
+      "p75_load_ms": 1592.0,
       "under_3_seconds": true
     },
     {
@@ -746,22 +746,22 @@
       "page": "profile.html",
       "samples": [
         {
-          "load_ms": 1974,
-          "domcontentloaded_ms": 1011,
-          "lcp_ms": 1028
+          "load_ms": 1905,
+          "domcontentloaded_ms": 920,
+          "lcp_ms": 940
         },
         {
-          "load_ms": 1989,
-          "domcontentloaded_ms": 1005,
-          "lcp_ms": 1020
+          "load_ms": 1916,
+          "domcontentloaded_ms": 935,
+          "lcp_ms": 940
         },
         {
-          "load_ms": 1920,
-          "domcontentloaded_ms": 994,
-          "lcp_ms": 1008
+          "load_ms": 1862,
+          "domcontentloaded_ms": 937,
+          "lcp_ms": 948
         }
       ],
-      "p75_load_ms": 1981.5,
+      "p75_load_ms": 1910.5,
       "under_3_seconds": true
     },
     {
@@ -769,22 +769,22 @@
       "page": "contact.html",
       "samples": [
         {
-          "load_ms": 1624,
-          "domcontentloaded_ms": 813,
-          "lcp_ms": 832
+          "load_ms": 1578,
+          "domcontentloaded_ms": 789,
+          "lcp_ms": 800
         },
         {
-          "load_ms": 1622,
-          "domcontentloaded_ms": 816,
-          "lcp_ms": 828
+          "load_ms": 1563,
+          "domcontentloaded_ms": 784,
+          "lcp_ms": 792
         },
         {
-          "load_ms": 1613,
-          "domcontentloaded_ms": 817,
-          "lcp_ms": 832
+          "load_ms": 1568,
+          "domcontentloaded_ms": 785,
+          "lcp_ms": 800
         }
       ],
-      "p75_load_ms": 1623.0,
+      "p75_load_ms": 1573.0,
       "under_3_seconds": true
     },
     {
@@ -792,22 +792,22 @@
       "page": "resumes.html",
       "samples": [
         {
-          "load_ms": 1863,
-          "domcontentloaded_ms": 184,
-          "lcp_ms": 768
+          "load_ms": 1825,
+          "domcontentloaded_ms": 173,
+          "lcp_ms": 740
         },
         {
-          "load_ms": 1874,
-          "domcontentloaded_ms": 186,
-          "lcp_ms": 788
+          "load_ms": 1825,
+          "domcontentloaded_ms": 173,
+          "lcp_ms": 740
         },
         {
-          "load_ms": 624,
-          "domcontentloaded_ms": 184,
-          "lcp_ms": 0
+          "load_ms": 1833,
+          "domcontentloaded_ms": 179,
+          "lcp_ms": 744
         }
       ],
-      "p75_load_ms": 1868.5,
+      "p75_load_ms": 1829.0,
       "under_3_seconds": true
     },
     {
@@ -815,22 +815,22 @@
       "page": "quality.html",
       "samples": [
         {
-          "load_ms": 1645,
-          "domcontentloaded_ms": 189,
-          "lcp_ms": 860
+          "load_ms": 1567,
+          "domcontentloaded_ms": 176,
+          "lcp_ms": 796
         },
         {
-          "load_ms": 1622,
-          "domcontentloaded_ms": 188,
-          "lcp_ms": 832
+          "load_ms": 1570,
+          "domcontentloaded_ms": 174,
+          "lcp_ms": 792
         },
         {
-          "load_ms": 1632,
-          "domcontentloaded_ms": 177,
-          "lcp_ms": 840
+          "load_ms": 645,
+          "domcontentloaded_ms": 175,
+          "lcp_ms": 0
         }
       ],
-      "p75_load_ms": 1638.5,
+      "p75_load_ms": 1568.5,
       "under_3_seconds": true
     },
     {
@@ -838,22 +838,22 @@
       "page": "cases/demandpilot.html",
       "samples": [
         {
-          "load_ms": 1818,
-          "domcontentloaded_ms": 188,
-          "lcp_ms": 888
+          "load_ms": 1734,
+          "domcontentloaded_ms": 172,
+          "lcp_ms": 832
         },
         {
-          "load_ms": 677,
-          "domcontentloaded_ms": 189,
+          "load_ms": 616,
+          "domcontentloaded_ms": 180,
           "lcp_ms": 0
         },
         {
-          "load_ms": 1779,
-          "domcontentloaded_ms": 180,
-          "lcp_ms": 844
+          "load_ms": 1766,
+          "domcontentloaded_ms": 195,
+          "lcp_ms": 856
         }
       ],
-      "p75_load_ms": 1798.5,
+      "p75_load_ms": 1750.0,
       "under_3_seconds": true
     },
     {
@@ -861,22 +861,22 @@
       "page": "cases/transactionshield.html",
       "samples": [
         {
-          "load_ms": 1646,
-          "domcontentloaded_ms": 181,
-          "lcp_ms": 876
+          "load_ms": 1569,
+          "domcontentloaded_ms": 183,
+          "lcp_ms": 812
         },
         {
-          "load_ms": 1616,
-          "domcontentloaded_ms": 184,
-          "lcp_ms": 840
+          "load_ms": 1571,
+          "domcontentloaded_ms": 172,
+          "lcp_ms": 816
         },
         {
-          "load_ms": 1652,
-          "domcontentloaded_ms": 184,
-          "lcp_ms": 884
+          "load_ms": 1598,
+          "domcontentloaded_ms": 178,
+          "lcp_ms": 832
         }
       ],
-      "p75_load_ms": 1649.0,
+      "p75_load_ms": 1584.5,
       "under_3_seconds": true
     }
   ],

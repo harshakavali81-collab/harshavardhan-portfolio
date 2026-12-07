@@ -1,12 +1,12 @@
 # Portfolio verification results
 
-Generated UTC: 2026-11-30T15:33:25.287763+00:00
+Generated UTC: 2026-12-07T15:37:40.060601+00:00
 
 Source commit: 44bc7aec7f5823c9827039a111e4b42b003cb85e
 
 ## Direct checks
 - Live and current-release URL checks: 26/26
-- External links: 274 reachable; 0 broken; 3 access-limited/unknown; 0 HTTP errors
+- External links: 275 reachable; 0 broken; 2 access-limited/unknown; 0 HTTP errors
 - Chromium, Firefox and WebKit viewport tests: 208/208 passed
 - Live site load under 3 seconds (p75 for every critical URL, desktop and simulated 4G mobile): PASS
 
@@ -14,25 +14,25 @@ Source commit: 44bc7aec7f5823c9827039a111e4b42b003cb85e
 
 | Page | Desktop ms | Simulated 4G mobile ms |
 |---|---:|---:|
-| index.html | 366.0 | 2589.5 |
-| all-projects.html | 288.5 | 1753.5 |
-| flagship-projects.html | 159.5 | 1375.0 |
-| certificates.html | 133.5 | 1093.5 |
-| portfolio-readiness.html | 136.5 | 1543.5 |
-| career-portfolio.html | 132.5 | 1228.0 |
-| work.html | 264.0 | 2123.5 |
-| job-platforms.html | 265.0 | 1724.0 |
-| evidence.html | 273.0 | 1649.5 |
-| engineering.html | 249.0 | 1207.5 |
-| proof-map.html | 237.5 | 1731.0 |
-| hiring.html | 187.0 | 1129.5 |
-| interview.html | 134.0 | 1614.5 |
-| profile.html | 301.5 | 1981.5 |
-| contact.html | 252.0 | 1623.0 |
-| resumes.html | 133.0 | 1868.5 |
-| quality.html | 131.5 | 1638.5 |
-| cases/demandpilot.html | 130.5 | 1798.5 |
-| cases/transactionshield.html | 140.5 | 1649.0 |
+| index.html | 301.5 | 2580.5 |
+| all-projects.html | 165.0 | 1799.0 |
+| flagship-projects.html | 117.0 | 957.5 |
+| certificates.html | 239.0 | 1528.0 |
+| portfolio-readiness.html | 66.0 | 1504.5 |
+| career-portfolio.html | 383.5 | 1808.5 |
+| work.html | 306.0 | 2040.5 |
+| job-platforms.html | 395.0 | 1721.0 |
+| evidence.html | 220.5 | 1622.0 |
+| engineering.html | 70.0 | 1708.5 |
+| proof-map.html | 234.0 | 1705.0 |
+| hiring.html | 205.0 | 1579.5 |
+| interview.html | 66.0 | 1592.0 |
+| profile.html | 171.5 | 1910.5 |
+| contact.html | 255.5 | 1573.0 |
+| resumes.html | 66.0 | 1829.0 |
+| quality.html | 151.0 | 1568.5 |
+| cases/demandpilot.html | 105.5 | 1750.0 |
+| cases/transactionshield.html | 383.5 | 1584.5 |
 
 ## Limits
 - All measured timings are from GitHub-hosted runners, not universal user experiences.
