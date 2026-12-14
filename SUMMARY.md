@@ -1,6 +1,6 @@
 # Portfolio verification results
 
-Generated UTC: 2026-12-07T15:37:40.060601+00:00
+Generated UTC: 2026-12-14T20:59:21.275993+00:00
 
 Source commit: 44bc7aec7f5823c9827039a111e4b42b003cb85e
 
@@ -14,25 +14,25 @@ Source commit: 44bc7aec7f5823c9827039a111e4b42b003cb85e
 
 | Page | Desktop ms | Simulated 4G mobile ms |
 |---|---:|---:|
-| index.html | 301.5 | 2580.5 |
-| all-projects.html | 165.0 | 1799.0 |
-| flagship-projects.html | 117.0 | 957.5 |
-| certificates.html | 239.0 | 1528.0 |
-| portfolio-readiness.html | 66.0 | 1504.5 |
-| career-portfolio.html | 383.5 | 1808.5 |
-| work.html | 306.0 | 2040.5 |
-| job-platforms.html | 395.0 | 1721.0 |
-| evidence.html | 220.5 | 1622.0 |
-| engineering.html | 70.0 | 1708.5 |
-| proof-map.html | 234.0 | 1705.0 |
-| hiring.html | 205.0 | 1579.5 |
-| interview.html | 66.0 | 1592.0 |
-| profile.html | 171.5 | 1910.5 |
-| contact.html | 255.5 | 1573.0 |
-| resumes.html | 66.0 | 1829.0 |
-| quality.html | 151.0 | 1568.5 |
-| cases/demandpilot.html | 105.5 | 1750.0 |
-| cases/transactionshield.html | 383.5 | 1584.5 |
+| index.html | 515.5 | 2581.0 |
+| all-projects.html | 384.5 | 1802.0 |
+| flagship-projects.html | 383.0 | 1368.0 |
+| certificates.html | 168.5 | 1555.0 |
+| portfolio-readiness.html | 458.0 | 1558.5 |
+| career-portfolio.html | 123.0 | 1839.0 |
+| work.html | 238.0 | 2078.5 |
+| job-platforms.html | 267.0 | 1712.0 |
+| evidence.html | 691.5 | 1645.5 |
+| engineering.html | 168.0 | 1729.5 |
+| proof-map.html | 223.0 | 1714.5 |
+| hiring.html | 1477.5 | 2570.5 |
+| interview.html | 147.0 | 2789.5 |
+| profile.html | 262.0 | 1922.0 |
+| contact.html | 264.5 | 1597.0 |
+| resumes.html | 181.0 | 1850.5 |
+| quality.html | 180.0 | 1603.5 |
+| cases/demandpilot.html | 123.0 | 1772.5 |
+| cases/transactionshield.html | 205.5 | 1606.5 |
 
 ## Limits
 - All measured timings are from GitHub-hosted runners, not universal user experiences.
